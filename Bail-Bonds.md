@@ -1,0 +1,1 @@
+We have created a simple guide to help you understand exactly how bail works, both at the national level and within your state. We need to start with the arrest, which leads to the person getting booked at the local jail where they are processed. https://southernbailbonds.com/about-us
